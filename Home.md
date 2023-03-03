@@ -2,7 +2,7 @@
 
 # Termidoof Wiki  
 Welcome to the Termidoof Wiki! This is a major WIP and more content will be added soon.  
-If you make a PR requesting a new feature, add a detailed description of it and it might be added to the Wiki.
+If you make a PR requesting a new feature, add a detailed description of it and it might be added to the Wiki at [Termidoof Features](https://github.com/televisionia/termidoof/wiki/Termidoof-Features).
 
 
 ### Featured contributors
