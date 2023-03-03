@@ -1,4 +1,4 @@
-### ASYMMETRIC ENCRYPTION ###
+## ASYMMETRIC ENCRYPTION ##
 
 > _Public-key cryptography, or asymmetric cryptography, is the field of cryptographic systems that use pairs of related keys. Each key pair consists of a public key and a corresponding private key. Key pairs are generated with [cryptographic](https://en.wikipedia.org/wiki/Cryptographic) [algorithms](https://en.wikipedia.org/wiki/Algorithms) based on [mathematical](https://en.wikipedia.org/wiki/Mathematical) problems termed [one-way functions](https://en.wikipedia.org/wiki/One-way_function). Security of public-key cryptography depends on keeping the private key secret; the public key can be openly distributed without compromising security._
 -- Wikipedia on [Asymmetric Encryption](https://en.wikipedia.org/wiki/Public-key_cryptography)
