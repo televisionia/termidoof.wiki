@@ -5,6 +5,6 @@ Welcome to the Termidoof Wiki! This is a major WIP and more content will be adde
 If you make a PR requesting a new feature, add a detailed description of it and it might be added to the Wiki.
 
 
-### Featured contributors:
+### Featured contributors
 * [Televisionia](https://github.com/televisionia/)
 * [Zormeister](https://github.com/Zormeister/)
